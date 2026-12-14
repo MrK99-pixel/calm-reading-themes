@@ -1,0 +1,101 @@
+{
+  "name": "calm-reading-themes",
+  "displayName": "Calm Reading Themes – Warm Light, Sepia & Soft Dark",
+  "description": "8 calm, low-glare color themes for VS Code: 2 soft dark and 6 warm light themes (sepia, parchment, sand, sage, paper). Every syntax color, comments included, meets WCAG AA contrast.",
+  "version": "1.0.0",
+  "publisher": "MrK99-pixel",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1f1d1b",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MrK99-pixel/calm-reading-themes"
+  },
+  "homepage": "https://mrk99-pixel.github.io/calm-reading-themes/",
+  "bugs": {
+    "url": "https://github.com/MrK99-pixel/calm-reading-themes/issues"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "dark theme",
+    "light theme",
+    "warm theme",
+    "low contrast",
+    "low glare",
+    "eye friendly",
+    "eye strain",
+    "eye care",
+    "reading",
+    "focus",
+    "calm",
+    "minimal",
+    "accessible",
+    "wcag",
+    "sepia",
+    "paper",
+    "parchment",
+    "sand",
+    "beige",
+    "sage",
+    "green",
+    "sunset",
+    "night",
+    "markdown",
+    "writing",
+    "cursor"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Calm Reading Night Focus",
+        "uiTheme": "vs-dark",
+        "path": "./themes/calm-reading-night-focus.json"
+      },
+      {
+        "label": "Calm Reading Warm Slate",
+        "uiTheme": "vs-dark",
+        "path": "./themes/calm-reading-warm-slate.json"
+      },
+      {
+        "label": "Calm Reading Sand Focus",
+        "uiTheme": "vs",
+        "path": "./themes/calm-reading-sand-focus.json"
+      },
+      {
+        "label": "Calm Reading Soft Parchment",
+        "uiTheme": "vs",
+        "path": "./themes/calm-reading-soft-parchment.json"
+      },
+      {
+        "label": "Calm Reading Sunset",
+        "uiTheme": "vs",
+        "path": "./themes/calm-reading-sunset.json"
+      },
+      {
+        "label": "Calm Reading Sage",
+        "uiTheme": "vs",
+        "path": "./themes/calm-reading-sage.json"
+      },
+      {
+        "label": "Calm Reading Paper",
+        "uiTheme": "vs",
+        "path": "./themes/calm-reading-paper.json"
+      },
+      {
+        "label": "Calm Reading Sky",
+        "uiTheme": "vs",
+        "path": "./themes/calm-reading-sky.json"
+      }
+    ]
+  }
+}

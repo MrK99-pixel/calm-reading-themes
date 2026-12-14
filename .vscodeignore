@@ -1,0 +1,8 @@
+build.py
+.gitignore
+.github/**
+__pycache__/**
+images/**
+!images/icon.png
+*.vsix
+docs/**

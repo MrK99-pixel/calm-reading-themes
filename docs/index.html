@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calm Reading Themes: warm light, sepia and soft dark themes for VS Code</title>
+<meta name="description" content="Eight calm, low-glare color themes for VS Code, Cursor and VSCodium: 2 soft dark and 6 warm light themes (sepia, parchment, sand, sunset, sage, paper, sky). Every syntax color meets WCAG AA contrast. Free and open source.">
+<link rel="canonical" href="https://mrk99-pixel.github.io/calm-reading-themes/">
+<link rel="icon" type="image/png" href="images/icon.png">
+<meta name="theme-color" content="#e4dacb">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calm Reading Themes">
+<meta property="og:title" content="Calm Reading Themes for VS Code: warm light, sepia and soft dark">
+<meta property="og:description" content="8 low-glare VS Code themes built for long reading and writing. Every syntax color, comments included, meets WCAG AA contrast.">
+<meta property="og:url" content="https://mrk99-pixel.github.io/calm-reading-themes/">
+<meta property="og:image" content="https://mrk99-pixel.github.io/calm-reading-themes/images/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The eight Calm Reading themes for VS Code shown side by side">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calm Reading Themes for VS Code">
+<meta name="twitter:description" content="8 low-glare VS Code themes: warm light, sepia and soft dark. WCAG AA syntax colors.">
+<meta name="twitter:image" content="https://mrk99-pixel.github.io/calm-reading-themes/images/social-preview.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Calm Reading Themes",
+  "alternateName": "Calm Reading Themes – Warm Light, Sepia & Soft Dark",
+  "description": "Eight calm, low-glare color themes for Visual Studio Code: two soft dark themes (Night Focus, Warm Slate) and six warm light themes (Sand Focus, Soft Parchment, Sunset, Sage, Paper, Sky). Every syntax color, comments included, meets WCAG AA contrast (4.5:1).",
+  "applicationCategory": "DeveloperApplication",
+  "applicationSubCategory": "VS Code color theme",
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareVersion": "1.0.0",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "url": "https://mrk99-pixel.github.io/calm-reading-themes/",
+  "downloadUrl": "https://github.com/MrK99-pixel/calm-reading-themes/releases/latest",
+  "codeRepository": "https://github.com/MrK99-pixel/calm-reading-themes",
+  "image": "https://mrk99-pixel.github.io/calm-reading-themes/images/overview.png",
+  "screenshot": [
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/night-focus.png",
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/warm-slate.png",
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/sand-focus.png",
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/soft-parchment.png",
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/sunset.png",
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/sage.png",
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/paper.png",
+    "https://mrk99-pixel.github.io/calm-reading-themes/images/sky.png"
+  ],
+  "keywords": "VS Code theme, warm light theme, sepia theme, low contrast theme, low glare, eye friendly, dark theme, reading, Markdown, accessible, WCAG AA, Cursor, VSCodium",
+  "author": {"@type": "Person", "name": "MrK99-pixel", "url": "https://github.com/MrK99-pixel"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Is there a VS Code light theme that isn't bright white?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. Calm Reading's Sand Focus, Soft Parchment, Sunset and Sage use tinted sand, sepia, peach and sage backgrounds with no pure white at all, and Paper is a warm off-white."}},
+    {"@type": "Question", "name": "Is there a sepia theme for VS Code?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Calm Reading Soft Parchment is a sepia, aged-paper light theme with a bronze accent, and Sand Focus is a matte beige variant with a teal-green accent."}},
+    {"@type": "Question", "name": "Which warm dark theme for VS Code avoids cold blue tones?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Calm Reading Warm Slate is a brown-grey dark theme with an amber accent, close in spirit to Gruvbox but softer."}},
+    {"@type": "Question", "name": "Do the Calm Reading themes meet accessibility contrast?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every syntax color, comments included, reaches at least 4.5:1 contrast against the editor background (WCAG AA). The build script measures and enforces this."}},
+    {"@type": "Question", "name": "Do the themes work in Cursor, Windsurf and VSCodium?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. They are a standard VS Code color theme extension: download the .vsix from the GitHub releases page and use Install from VSIX in any of these editors."}},
+    {"@type": "Question", "name": "Will these themes reduce eye strain?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Eye comfort is personal and no theme is a medical treatment. The themes avoid common causes of glare (pure white backgrounds, pure black with bright text, neon syntax colors) while keeping every syntax color above WCAG AA contrast."}}
+  ]
+}
+</script>
+<style>
+:root{--bg:#e4dacb;--surface:#ece4d7;--border:#c6baa5;--text:#2b261f;--muted:#4f4538;--accent:#2f5d50;--mark:rgba(196,140,50,.25)}
+@media (prefers-color-scheme: dark){:root{--bg:#1f1d1b;--surface:#2a2724;--border:#3a3631;--text:#e4ddd2;--muted:#b0a798;--accent:#d2a463;--mark:rgba(210,164,99,.2)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.7 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+main{max-width:980px;margin:0 auto;padding:48px 24px 80px}
+h1{font-size:2.6rem;line-height:1.15;margin:0 0 .4em}
+h2{font-size:1.7rem;margin:2.2em 0 .6em;color:var(--accent)}
+h3{font-size:1.25rem;margin:1.8em 0 .3em}
+p.lead{font-size:1.2rem;color:var(--muted);margin-top:0}
+strong{background:var(--mark);padding:0 3px;border-radius:4px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--border);display:block}
+figure{margin:1.2em 0 2em}
+figcaption{font-size:.95rem;color:var(--muted);margin-top:.5em}
+.buttons{display:flex;gap:14px;flex-wrap:wrap;margin:1.6em 0 2.4em}
+.btn{display:inline-block;padding:.65em 1.2em;border-radius:8px;border:1px solid var(--accent);text-decoration:none;font-family:system-ui,sans-serif;font-size:1rem}
+.btn.primary{background:var(--accent);color:var(--bg)}
+table{border-collapse:collapse;width:100%;font-size:1rem;margin:1em 0}
+th,td{border:1px solid var(--border);padding:.5em .8em;text-align:left}
+th{background:var(--surface)}
+code,pre{font-family:"JetBrains Mono","DejaVu Sans Mono",Consolas,monospace;font-size:.9em;background:var(--surface);border-radius:6px}
+code{padding:.1em .35em}
+pre{padding:1em;overflow-x:auto;border:1px solid var(--border)}
+details{border:1px solid var(--border);border-radius:8px;padding:.6em 1em;margin:.7em 0;background:var(--surface)}
+summary{cursor:pointer;font-weight:bold}
+footer{margin-top:4em;font-size:.95rem;color:var(--muted);border-top:1px solid var(--border);padding-top:1.2em}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Calm Reading Themes for VS Code</h1>
+<p class="lead">Eight calm, low-glare color themes for Visual Studio Code: two soft dark themes and six warm light themes in sepia, parchment, sand, sunset, sage, paper and sky tones. Built for long reading and writing sessions.</p>
+</header>
+
+<div class="buttons">
+<a class="btn primary" href="https://github.com/MrK99-pixel/calm-reading-themes/releases/latest">Download (.vsix)</a>
+<a class="btn" href="https://github.com/MrK99-pixel/calm-reading-themes">Source on GitHub</a>
+</div>
+
+<figure>
+<img src="images/overview.png" width="1248" height="1520" alt="All eight Calm Reading themes in VS Code: Night Focus, Warm Slate, Sand Focus, Soft Parchment, Sunset, Sage, Paper and Sky">
+<figcaption>The eight themes. Top row: the two dark themes. Below: the six light themes.</figcaption>
+</figure>
+
+<h2>Why Calm Reading?</h2>
+<ul>
+<li><strong>No pure white, no pure black.</strong> Light themes sit on warm paper, sand and sage tones. Dark themes use soft charcoal and warm slate.</li>
+<li><strong>Readable comments.</strong> Every syntax color, comments and docstrings included, meets WCAG AA contrast (4.5:1). Many popular themes fail this on comments.</li>
+<li><strong>Quiet syntax colors.</strong> One accent color per theme and muted, low-saturation tones for everything else.</li>
+<li><strong>Good for Markdown and prose.</strong> Headings, bold text, links, quotes and code blocks stay distinct but calm.</li>
+<li><strong>Works everywhere VS Code extensions work:</strong> VS Code, Cursor, Windsurf and VSCodium.</li>
+</ul>
+
+<h2>The eight themes</h2>
+<table>
+<thead><tr><th>Theme</th><th>Type</th><th>Look</th><th>Lowest syntax contrast</th></tr></thead>
+<tbody>
+<tr><td>Night Focus</td><td>Dark</td><td>Cool charcoal, mint accent, soft gold highlights</td><td>5.47 : 1</td></tr>
+<tr><td>Warm Slate</td><td>Dark</td><td>Warm brown-grey, amber accent, no cold blues</td><td>5.00 : 1</td></tr>
+<tr><td>Sand Focus</td><td>Light</td><td>Sand beige, deep teal-green accent</td><td>4.54 : 1</td></tr>
+<tr><td>Soft Parchment</td><td>Light</td><td>Sepia, aged paper, bronze accent</td><td>4.53 : 1</td></tr>
+<tr><td>Sunset</td><td>Light</td><td>Peach and apricot, plum accent</td><td>4.55 : 1</td></tr>
+<tr><td>Sage</td><td>Light</td><td>Pale sage green, forest accent</td><td>4.61 : 1</td></tr>
+<tr><td>Paper</td><td>Light</td><td>Warm off-white, teal accent</td><td>4.99 : 1</td></tr>
+<tr><td>Sky</td><td>Light</td><td>Cool near-white, clear blue accent</td><td>4.56 : 1</td></tr>
+</tbody>
+</table>
+
+<h3>Night Focus: a calm charcoal dark theme</h3>
+<figure><img src="images/night-focus.png" width="1200" height="720" loading="lazy" alt="Calm Reading Night Focus, a dark VS Code theme with a charcoal background and mint accent"></figure>
+
+<h3>Warm Slate: a warm brown dark theme without cold blues</h3>
+<figure><img src="images/warm-slate.png" width="1200" height="720" loading="lazy" alt="Calm Reading Warm Slate, a warm brown-grey dark VS Code theme with an amber accent"></figure>
+
+<h3>Sand Focus: a matte beige light theme</h3>
+<figure><img src="images/sand-focus.png" width="1200" height="720" loading="lazy" alt="Calm Reading Sand Focus, a beige light VS Code theme with a teal-green accent"></figure>
+
+<h3>Soft Parchment: a sepia light theme for VS Code</h3>
+<figure><img src="images/soft-parchment.png" width="1200" height="720" loading="lazy" alt="Calm Reading Soft Parchment, a sepia parchment light VS Code theme with a bronze accent"></figure>
+
+<h3>Sunset: a warm peach light theme</h3>
+<figure><img src="images/sunset.png" width="1200" height="720" loading="lazy" alt="Calm Reading Sunset, a peach light VS Code theme with a plum accent"></figure>
+
+<h3>Sage: a pale green light theme</h3>
+<figure><img src="images/sage.png" width="1200" height="720" loading="lazy" alt="Calm Reading Sage, a pale green light VS Code theme with a forest accent"></figure>
+
+<h3>Paper: a warm off-white light theme</h3>
+<figure><img src="images/paper.png" width="1200" height="720" loading="lazy" alt="Calm Reading Paper, an off-white paper light VS Code theme with a teal accent"></figure>
+
+<h3>Sky: a soft classic light theme</h3>
+<figure><img src="images/sky.png" width="1200" height="720" loading="lazy" alt="Calm Reading Sky, a cool white light VS Code theme with a blue accent"></figure>
+
+<h2>Install</h2>
+<ol>
+<li>Download <code>calm-reading-themes-1.0.0.vsix</code> from the <a href="https://github.com/MrK99-pixel/calm-reading-themes/releases/latest">latest release</a>.</li>
+<li>In VS Code, Cursor, Windsurf or VSCodium open the Extensions view, click <code>...</code> and choose <strong>Install from VSIX...</strong></li>
+<li>Press <code>Ctrl+K Ctrl+T</code> (<code>Cmd+K Cmd+T</code> on macOS) and type <em>Calm Reading</em>.</li>
+</ol>
+<pre><code>code --install-extension calm-reading-themes-1.0.0.vsix</code></pre>
+
+<h2>Frequently asked questions</h2>
+<details><summary>Is there a VS Code light theme that isn't bright white?</summary>
+<p>Yes. Sand Focus, Soft Parchment, Sunset and Sage use tinted backgrounds with no pure white at all, and Paper is a warm off-white.</p></details>
+<details><summary>Is there a sepia theme for VS Code?</summary>
+<p>Soft Parchment is a sepia, aged-paper light theme with a bronze accent. Sand Focus is a matte beige variant with a teal-green accent.</p></details>
+<details><summary>Which warm dark theme avoids cold blue tones?</summary>
+<p>Warm Slate: a brown-grey dark theme with an amber accent, close in spirit to Gruvbox but softer.</p></details>
+<details><summary>Do the themes meet accessibility contrast?</summary>
+<p>Yes. Every syntax color, comments included, reaches at least 4.5:1 against the editor background (WCAG AA). The build script measures and enforces it.</p></details>
+<details><summary>Do they work in Cursor, Windsurf and VSCodium?</summary>
+<p>Yes. They are a standard VS Code color theme extension and install from the .vsix file in any of these editors.</p></details>
+<details><summary>Will these themes reduce eye strain?</summary>
+<p>Eye comfort is personal and no theme is a medical treatment. These themes avoid common causes of glare (pure white backgrounds, pure black with bright text, neon syntax colors) while keeping every syntax color above WCAG AA contrast.</p></details>
+<details><summary>Are they similar to Gruvbox, Everforest, Solarized, Rosé Pine Dawn or Flexoki?</summary>
+<p>They share the idea of warm, low-saturation colors. Warm Slate is close to Gruvbox, Sage to Everforest Light, Soft Parchment and Sand Focus to Solarized Light, Sunset to Rosé Pine Dawn, and Paper to Flexoki Light. Calm Reading is a little softer and uses a single accent color per theme.</p></details>
+
+<footer>
+<p>Calm Reading Themes is free and open source under the MIT license. <a href="https://github.com/MrK99-pixel/calm-reading-themes">Source, issues and releases on GitHub</a>.</p>
+</footer>
+</main>
+</body>
+</html>
