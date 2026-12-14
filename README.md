@@ -13,6 +13,7 @@ Works in **VS Code**, **Cursor**, **Windsurf**, **VSCodium** and any other edito
 - **No pure white, no pure black.** The light themes sit on warm paper, sand and sage tones. The dark themes use soft charcoal and warm slate. This keeps the screen gentle in both bright and dim rooms.
 - **Readable comments.** Many popular themes make comments so faint that they fail accessibility contrast. Here every syntax color, comments and docstrings included, is checked against WCAG AA.
 - **Quiet syntax colors.** Each theme uses one accent color for keywords, links and the cursor, and muted, low-saturation tones for everything else, so the code doesn't shout.
+- **Made for focus.** Low stimulation and no visual noise. See the [ADHD-friendly focus setup](#focus-setup-adhd-friendly-distraction-free) and the [dyslexia-friendly reading](#dyslexia-friendly-reading) tips.
 - **Good for Markdown and prose.** Headings, bold text, links, quotes and code blocks all get distinct but calm colors, so long documents stay easy to scan.
 - **The whole editor is themed.** Side bar, tabs, terminal, panels, menus, git decorations and the diff view all follow the same palette.
 
@@ -119,6 +120,49 @@ The themes were first designed as reading themes, where extra line spacing helps
 "markdown.preview.lineHeight": 1.7
 ```
 
+## Focus setup (ADHD-friendly, distraction-free)
+
+A calm theme is only half of a quiet editor. If you get easily pulled away by blinking cursors, pop-ups and busy side panels (common with ADHD, and in long writing sessions in general), these settings turn VS Code into a low-stimulation, distraction-free workspace. Pair them with any Calm Reading theme:
+
+```jsonc
+// settings.json
+"workbench.reduceMotion": "on",
+"workbench.activityBar.location": "hidden",
+"workbench.tips.enabled": false,
+"breadcrumbs.enabled": false,
+"editor.minimap.enabled": false,
+"editor.stickyScroll.enabled": false,
+"editor.cursorBlinking": "solid",
+"editor.occurrencesHighlight": "off",
+"editor.hover.delay": 800,
+"editor.wordWrap": "on",
+"editor.lineHeight": 1.8,
+"zenMode.centerLayout": true,
+// optional: hide AI ghost-text suggestions while you think
+"editor.inlineSuggest.enabled": false
+```
+
+Then press `Ctrl+K Z` (`Cmd+K Z` on macOS) for **Zen Mode**, a full-screen view with only the file you are working on. Press `Esc` twice to leave it.
+
+## Dyslexia-friendly reading
+
+Dyslexia style guides, such as the one from the British Dyslexia Association, recommend dark text on a light background that is not pure white, such as cream or a soft pastel, because bright white can look dazzling. That is exactly what **Sand Focus**, **Soft Parchment**, **Sunset** and **Sage** do. For a dark theme, **Warm Slate** avoids pure black and harsh blue tones.
+
+A legibility-focused font and a little more spacing help as well. [Atkinson Hyperlegible Mono](https://github.com/googlefonts/atkinson-hyperlegible-next-mono) is a free monospace font from the Braille Institute, designed so that similar letters such as `l`, `I` and `1` are easy to tell apart:
+
+```jsonc
+// settings.json
+"editor.fontFamily": "'Atkinson Hyperlegible Mono', monospace",
+"editor.fontSize": 16,
+"editor.lineHeight": 1.8,
+"editor.letterSpacing": 0.5,
+"editor.fontLigatures": false,
+"markdown.preview.fontFamily": "'Atkinson Hyperlegible Next', sans-serif",
+"markdown.preview.lineHeight": 1.8
+```
+
+Every reader is different: try a few themes and keep the one that feels easiest to you.
+
 ## Accessibility and contrast
 
 All syntax colors (keywords, strings, numbers, functions, types, comments and plain text) reach at least **4.5:1** contrast against the editor background, the WCAG 2.x AA level for normal text. `build.py` measures every color and darkens or lightens any that falls short, so the numbers below are guaranteed by the build:
@@ -169,6 +213,18 @@ Yes: that is what most of this pack is for. Sand Focus, Soft Parchment, Sunset a
 
 **Which theme should I try first?**
 For a dark theme, Night Focus if you like cool tones and Warm Slate if you like warm ones. For a light theme, Sand Focus or Soft Parchment if you want a sepia, book-like feel, and Sage if you prefer green.
+
+**Is there a VS Code theme for ADHD?**
+No color theme treats ADHD, but a calm, low-stimulation editor can make it easier to stay focused. Calm Reading keeps colors quiet and uses a single accent color, and the [focus setup](#focus-setup-adhd-friendly-distraction-free) above removes most visual distractions from VS Code.
+
+**Is there a dyslexia-friendly VS Code theme?**
+Sand Focus, Soft Parchment, Sunset and Sage follow the common dyslexia style guide advice of dark text on a cream or pastel background instead of pure white. See [dyslexia-friendly reading](#dyslexia-friendly-reading) for font and spacing settings.
+
+**Is there a VS Code theme that looks like a Kindle or an e-ink screen?**
+Soft Parchment and Paper are the closest: warm, matte, paper-like backgrounds with dark text and very little color.
+
+**Is there a Gruvbox or Solarized alternative with softer colors?**
+Yes. Warm Slate is a softer take on Gruvbox Dark, and Sand Focus and Soft Parchment are warmer, calmer alternatives to Solarized Light.
 
 **Will these themes reduce eye strain?**
 Eye comfort is personal, and no color theme is a medical treatment. These themes avoid the usual causes of glare (pure white backgrounds, pure black with bright text, saturated neon syntax colors) while keeping every syntax color above the WCAG AA contrast level.
